@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and model files (too large for Git; download them instead)
+data/
+*.pt
+*.pth
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
