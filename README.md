@@ -9,7 +9,8 @@ My notebooks and exercises from *PyTorch for Deep Learning Bootcamp* (Andrei Nea
 
 ## Progress
 
-- [x] 02 — PyTorch fundamentals
-- [x] 03 — PyTorch Workflow
+- [x] 02 — Fundamentals
+- [x] 03 — Workflow
 - [x] 04 — Neural Network Classification
-- [ ] 05 — Computer Vision
+- [x] 05 — Computer Vision
+- [ ] 06 - Custom Datasets
